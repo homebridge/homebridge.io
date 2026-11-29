@@ -4,9 +4,9 @@
       "name": "Homebridge trixie (32bit)",
       "description": "Official Homebridge Raspberry Pi Image trixie (32bit) - Not Recommended, support will be ending Spring 2027",
       "init_format": "systemd",
-      "url": "https://github.com/homebridge/homebridge-raspbian-image/releases/download/v2.0.25/image_2026-11-15-Homebridge-trixie-32bit.zip",
+      "url": "https://github.com/homebridge/homebridge-raspbian-image/releases/download/v2.0.26/image_2026-11-29-Homebridge-trixie-32bit.zip",
       "icon": "https://user-images.githubusercontent.com/3979615/116509191-3c35f880-a906-11eb-9a7f-7cad7c2aa641.png",
-      "release_date": "2026-11-15",
+      "release_date": "2026-11-29",
       "devices": [
         "pi5-32bit",
         "pi4-32bit",
@@ -14,28 +14,28 @@
         "pi2-32bit"
       ],
       "website": "https://github.com/homebridge/homebridge-raspbian-image/wiki/Getting-Started",
-      "extract_size": 3430940672,
-      "image_download_size": 990622777,
-      "extract_sha256": "ed58469dfbee785471c30df531207539d89649093eb6b4014ea1f2839d59e33c",
-      "image_download_sha256": "26cbff668b090b59ceb811eb793050e50e4179ea9703d3112412f60571e417e6"
+      "extract_size": 3439329280,
+      "image_download_size": 993896402,
+      "extract_sha256": "81ae18b0d1a864a7d32008aceee0248df02320f1a66ce139620083aaae6bd360",
+      "image_download_sha256": "85930e6bab02405896ad28c929d230ce34e8dab6cd5cd63544d56ac79f093ca6"
     },
     {
       "name": "Homebridge trixie (64bit)",
       "description": "Official Homebridge Raspberry Pi Image trixie (64bit) - Recommended",
       "init_format": "systemd",
-      "url": "https://github.com/homebridge/homebridge-raspbian-image/releases/download/v2.0.25/image_2026-11-15-Homebridge-trixie-64bit.zip",
+      "url": "https://github.com/homebridge/homebridge-raspbian-image/releases/download/v2.0.26/image_2026-11-29-Homebridge-trixie-64bit.zip",
       "icon": "https://user-images.githubusercontent.com/3979615/116509191-3c35f880-a906-11eb-9a7f-7cad7c2aa641.png",
-      "release_date": "2026-11-15",
+      "release_date": "2026-11-29",
       "devices": [
         "pi5-64bit",
         "pi4-64bit",
         "pi3-64bit"
       ],
       "website": "https://github.com/homebridge/homebridge-raspbian-image/wiki/Getting-Started",
-      "extract_size": 3841982464,
-      "image_download_size": 1042391150,
-      "extract_sha256": "fd54223913592474d68fc27f4c1183a88e1609d829c95099c1cbba8112e71951",
-      "image_download_sha256": "5cc28ce71d1ead28e5c0a72cf8de9f8f96b44c18ae1831fb6a19bf7bc5c1e44a"
+      "extract_size": 3858759680,
+      "image_download_size": 1045657251,
+      "extract_sha256": "522507e7b88c1e86cc638c4bf57479743354ac72288a702340634575f14ea179",
+      "image_download_sha256": "7136a924c335a07d286b9aa853ef7b131e7d6c38789c9cef433363ad8979c34f"
     }
   ]
 }
