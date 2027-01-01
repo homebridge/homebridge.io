@@ -1,0 +1,112 @@
+// The parts that more than one page uses
+
+.wrap {
+  width: 100%;
+  max-width: 75rem;
+  margin: 0 auto;
+  padding-right: 1.25rem;
+  padding-left: 1.25rem;
+}
+
+.section {
+  padding: 4rem 0;
+
+  &.tinted {
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    background: var(--surface);
+  }
+
+  h2 {
+    margin: 0 0 0.75rem;
+    font-size: clamp(1.625rem, 1.3rem + 1.4vw, 2.125rem);
+  }
+}
+
+.lead {
+  max-width: 44rem;
+  margin: 0 0 2rem;
+  color: var(--muted);
+  font-size: 1.125rem;
+}
+
+p a,
+li a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 3rem;
+  padding: 0.5rem 1.375rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  background: #7a28d1;
+  color: #fff;
+  font-weight: 600;
+
+  &:hover {
+    background: #6a1fba;
+    color: #fff;
+    text-decoration: none;
+  }
+
+  &.outline {
+    border-color: var(--control);
+    background: none;
+    color: var(--link);
+
+    &:hover {
+      background: var(--tint);
+    }
+  }
+}
+
+.card {
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  background: var(--bg);
+
+  .tinted & {
+    background: var(--bg);
+  }
+
+  h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1.25rem;
+  }
+
+  p:last-child,
+  ul:last-child {
+    margin-bottom: 0;
+  }
+}
+
+// The title of the smaller pages
+.page-title {
+  padding: 3rem 0;
+  background:
+    radial-gradient(55% 110% at 62% 0%, rgb(62 122 118 / 90%), transparent),
+    radial-gradient(45% 90% at 12% 100%, #431a55, transparent),
+    radial-gradient(45% 90% at 95% 100%, #2a2466, transparent), var(--night);
+  color: var(--night-text);
+
+  h1 {
+    margin: 0;
+    color: inherit;
+    font-size: clamp(2rem, 1.6rem + 1.8vw, 2.75rem);
+    font-weight: 700;
+  }
+
+  p {
+    max-width: 44rem;
+    margin: 0.75rem 0 0;
+    color: var(--night-muted);
+    font-size: 1.125rem;
+  }
+}

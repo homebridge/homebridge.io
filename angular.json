@@ -63,11 +63,10 @@
               }
             ],
             "styles": [
+              "node_modules/bootstrap/dist/css/bootstrap-reboot.min.css",
               "src/scss/styles.scss"
             ],
-            "scripts": [
-              "src/assets/background.js"
-            ],
+            "scripts": [],
             "extractLicenses": false,
             "sourceMap": true,
             "optimization": false,

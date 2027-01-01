@@ -1,0 +1,84 @@
+// The same colours and fonts as developers.homebridge.io (homebridge.github.io)
+// and its analytics page (homebridge/analytics). Change them in all three.
+//
+// Every colour of the site is here, once for light and once for dark. The
+// attribute is set by the small script in index.html and by ThemeService, and
+// is the one that Bootstrap's reboot also listens to.
+//
+// Text colours have a contrast of at least 4.5 to 1 on each of the four
+// backgrounds (bg, surface, code-bg, tint), and --control has at least 3 to 1.
+// Measure again when you change one.
+
+:root {
+  // The brand. The same in both modes.
+  --night: #150a34;
+  --night-raised: #2d114c;
+  --night-line: #3d1a63;
+  --night-text: #fff;
+  --night-muted: #cfc6e2;
+  --night-control: #8d7cb8;
+
+  --font-body: system-ui, -apple-system, 'Segoe UI', roboto, 'Helvetica Neue', 'Noto Sans', arial, sans-serif;
+  --font-heading: din-2014, var(--font-body);
+  --font-code: ui-monospace, sfmono-regular, menlo, consolas, 'Liberation Mono', monospace;
+
+  --header-height: 4rem;
+  --radius: 0.5rem;
+}
+
+@mixin light {
+  color-scheme: light;
+
+  --bg: #fff;
+  --surface: #faf8fd;
+  --code-bg: #f6f3fa;
+  --tint: #f1e8fc;
+  --line: #e4deed;
+  --control: #8b81a3;
+  --text: #2f2942;
+  --muted: #625a78;
+  --heading: #1d1233;
+  --link: #7a28d1;
+  --focus: #8a36e3;
+  --shadow: 0 0.5rem 1.5rem rgb(29 18 51 / 18%);
+}
+
+[data-bs-theme='light'] {
+  @include light;
+}
+
+[data-bs-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #15111e;
+  --surface: #1b1627;
+  --code-bg: #211b30;
+  --tint: #2e2145;
+  --line: #352c4a;
+  --control: #786d94;
+  --text: #d9d4e5;
+  --muted: #a69dbd;
+  --heading: #f4f1fa;
+  --link: #c99aff;
+  --focus: #c084ff;
+  --shadow: 0 0.5rem 1.5rem rgb(0 0 0 / 55%);
+}
+
+// Paper is always light: a printer leaves the dark background out
+@media print {
+  [data-bs-theme] {
+    @include light;
+  }
+}
+
+// Hand the colours to Bootstrap's reboot
+[data-bs-theme] {
+  --bs-body-bg: var(--bg);
+  --bs-body-color: var(--text);
+  --bs-body-font-family: var(--font-body);
+  --bs-body-line-height: 1.65;
+  --bs-font-monospace: var(--font-code);
+  --bs-heading-color: var(--heading);
+  --bs-border-color: var(--line);
+  --bs-code-color: var(--heading);
+}

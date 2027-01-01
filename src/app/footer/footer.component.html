@@ -1,4 +1,11 @@
-<footer class="d-flex flex-column mt-auto w-100 pe-1 ps-1 homebridge-purple-200">
+<footer class="wrap">
+  <ul>
+    @for (link of links; track link.href) {
+      <li>
+        <a [href]="link.href">{{ link.label }}</a>
+      </li>
+    }
+  </ul>
   <p>
     Homebridge is brought to you by thousands of plugin developers, dozens of core contributors,
     <a href="https://twitter.com/pieceofsummer">&#64;pieceofsummer</a> who reverse-engineered HomeKit,
@@ -6,11 +13,11 @@
     <a href="https://twitter.com/nfarina">&#64;nfarina</a>, and home hackers like you.
   </p>
   <p>
-    Site design by <a href="https://taitbrown.com">Tait Brown</a>
-    <span> | </span>
+    Original site design by <a href="https://taitbrown.com">Tait Brown</a>
+    <span aria-hidden="true"> | </span>
     Logo by <a href="https://github.com/ggabogarcia">Gabriel Garcia</a>
-    <span> | </span>
+    <span aria-hidden="true"> | </span>
     &copy; {{ currentYear }}
-    <a href="https://github.com/homebridge/homebridge/graphs/contributors"> Homebridge </a>
+    <a href="https://github.com/homebridge/homebridge/graphs/contributors">Homebridge</a>
   </p>
 </footer>

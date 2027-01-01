@@ -1,0 +1,135 @@
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="tagline">HomeKit support for the impatient</p>
+      <h1>Add more smart devices to Apple Home</h1>
+      <p class="hero-text">
+        Homebridge is free software that runs on your home network. Its plugins connect devices that do not support
+        HomeKit, so you can use them in the Home app and with Siri.
+      </p>
+      <div class="hero-buttons">
+        <a class="button" routerLink="/how-to-install-homebridge">Install Homebridge</a>
+        <a class="button outline" routerLink="/" fragment="plugins">Find a plugin</a>
+      </div>
+    </div>
+    <img
+      class="screen"
+      width="1180"
+      height="760"
+      alt="Plugins page of the Homebridge UI, with plugins such as Govee, SwitchBot, Ring and UniFi Protect"
+      [src]="`assets/images/homebridge-ui-${themeService.theme()}.webp`"
+    />
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <ol class="steps">
+      @for (step of steps; track step.title) {
+        <li class="card">
+          <fa-icon class="step-icon" [fixedWidth]="true" [icon]="step.icon" />
+          <h3>{{ step.title }}</h3>
+          <p>{{ step.text }}</p>
+        </li>
+      }
+    </ol>
+    <p class="note">
+      <strong>New in Homebridge 2:</strong> plugins can also use
+      <a href="https://github.com/homebridge/homebridge/wiki/Matter-Plugins">Matter</a>. With such a plugin, your
+      devices work in Google Home, Amazon Alexa, SmartThings and other Matter apps too.
+    </p>
+  </div>
+</section>
+
+<section id="plugins" class="section tinted">
+  <div class="wrap">
+    <h2>Find a plugin</h2>
+    <p class="lead">The community has made more than 6,000 plugins, for thousands of different devices.</p>
+
+    <form class="search" role="search" (ngSubmit)="search()">
+      <input
+        name="search"
+        type="search"
+        placeholder="Your device, for example: ring"
+        aria-label="Search for a plugin on npm"
+        [(ngModel)]="searchInput"
+      />
+      <button class="button" type="submit"><fa-icon [icon]="faMagnifyingGlass" /> Search on npm</button>
+    </form>
+
+    <ul class="chips" aria-label="Well-known plugins">
+      @for (plugin of plugins; track plugin.href) {
+        <li>
+          <a [href]="plugin.href">{{ plugin.label }}</a>
+        </li>
+      }
+    </ul>
+
+    <div class="plugin-cards">
+      <div class="card">
+        <h3>See all plugins</h3>
+        <p>
+          <a href="https://developers.homebridge.io/analytics/?sort=downloads&order=desc">The plugin list</a> has
+          filters, such as for plugins that are ready for Homebridge 2, and shows how many people download each one.
+        </p>
+      </div>
+      <div class="card certified">
+        <img src="assets/images/homebridge-certified.svg" width="56" height="56" alt="" />
+        <div>
+          <h3>Certified by Homebridge</h3>
+          <p>
+            These plugins passed our automatic checks, and a person looked at their code.
+            <a href="https://developers.homebridge.io/analytics/?certified=true">See the certified plugins</a>, or read
+            <a href="https://github.com/homebridge/plugins/wiki/Certified-by-Homebridge">what it means</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap ui-grid">
+    <div>
+      <h2>Everything in your browser</h2>
+      <p class="lead">
+        With the <a href="https://github.com/homebridge/homebridge-config-ui-x">Homebridge UI</a>, you manage your
+        plugins, settings and accessories on a web page. You do not need to write settings by hand.
+      </p>
+    </div>
+    <ul class="checks">
+      @for (feature of uiFeatures; track feature) {
+        <li><fa-icon [icon]="faCheck" /> {{ feature }}</li>
+      }
+    </ul>
+  </div>
+</section>
+
+<section id="install" class="section tinted">
+  <div class="wrap">
+    <h2>Install Homebridge</h2>
+    <p class="lead">
+      Homebridge runs on many systems. A <a routerLink="/raspberry-pi-image">Raspberry Pi with our ready-made image</a>
+      is an easy way to start.
+    </p>
+    <app-install-guides />
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Join the community</h2>
+    <ul class="community">
+      @for (item of community; track item.href) {
+        <li>
+          <a class="card" [href]="item.href">
+            <fa-icon class="step-icon" [fixedWidth]="true" [icon]="item.icon" />
+            <h3>{{ item.title }}</h3>
+            <p>{{ item.text }}</p>
+          </a>
+        </li>
+      }
+    </ul>
+  </div>
+</section>

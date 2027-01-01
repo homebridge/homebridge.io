@@ -1,4 +1,29 @@
-h1,
-.h1 {
-  font-size: 1.75rem;
+.columns {
+  display: grid;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+}
+
+.card img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 1.5rem;
+}
+
+@media (min-width: 992px) {
+  .columns {
+    grid-template-columns: 3fr 2fr;
+  }
 }

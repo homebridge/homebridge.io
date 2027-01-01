@@ -1,7 +1,6 @@
-<div class="d-flex flex-column h-100">
-  <div class="w-100">
-    <app-header />
-    <router-outlet />
-    <app-footer />
-  </div>
-</div>
+<a class="skip-link" href="#content" (click)="skipToPage($event)">Skip to the page</a>
+<app-header />
+<main id="content" tabindex="-1">
+  <router-outlet />
+</main>
+<app-footer />

@@ -1,0 +1,14 @@
+<ul class="systems">
+  @for (system of systems; track system.name) {
+    <li class="card">
+      <h3><fa-icon [fixedWidth]="true" [icon]="system.icon" /> {{ system.name }}</h3>
+      <ul>
+        @for (guide of system.guides; track guide.href) {
+          <li>
+            <a [href]="guide.href">{{ guide.label }}</a>
+          </li>
+        }
+      </ul>
+    </li>
+  }
+</ul>
